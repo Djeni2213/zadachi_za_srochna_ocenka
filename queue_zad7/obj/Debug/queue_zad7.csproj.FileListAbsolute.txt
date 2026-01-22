@@ -1,0 +1,7 @@
+D:\school\Djeni 10a\Programirane\srochnaOcenka_zad\srochnaOcenka_zad\srochnaOcenka_zad\queue_zad7\bin\Debug\queue_zad7.exe.config
+D:\school\Djeni 10a\Programirane\srochnaOcenka_zad\srochnaOcenka_zad\srochnaOcenka_zad\queue_zad7\bin\Debug\queue_zad7.exe
+D:\school\Djeni 10a\Programirane\srochnaOcenka_zad\srochnaOcenka_zad\srochnaOcenka_zad\queue_zad7\bin\Debug\queue_zad7.pdb
+D:\school\Djeni 10a\Programirane\srochnaOcenka_zad\srochnaOcenka_zad\srochnaOcenka_zad\queue_zad7\obj\Debug\queue_zad7.csproj.AssemblyReference.cache
+D:\school\Djeni 10a\Programirane\srochnaOcenka_zad\srochnaOcenka_zad\srochnaOcenka_zad\queue_zad7\obj\Debug\queue_zad7.csproj.CoreCompileInputs.cache
+D:\school\Djeni 10a\Programirane\srochnaOcenka_zad\srochnaOcenka_zad\srochnaOcenka_zad\queue_zad7\obj\Debug\queue_zad7.exe
+D:\school\Djeni 10a\Programirane\srochnaOcenka_zad\srochnaOcenka_zad\srochnaOcenka_zad\queue_zad7\obj\Debug\queue_zad7.pdb

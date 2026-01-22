@@ -1,0 +1,14 @@
+C:\Users\STUDENTS-1211-7\Desktop\Djeni 10a\srochnaOcenka_zad\stack_zad1\bin\Debug\stack_zad1.exe.config
+C:\Users\STUDENTS-1211-7\Desktop\Djeni 10a\srochnaOcenka_zad\stack_zad1\bin\Debug\stack_zad1.exe
+C:\Users\STUDENTS-1211-7\Desktop\Djeni 10a\srochnaOcenka_zad\stack_zad1\bin\Debug\stack_zad1.pdb
+C:\Users\STUDENTS-1211-7\Desktop\Djeni 10a\srochnaOcenka_zad\stack_zad1\obj\Debug\stack_zad1.csproj.AssemblyReference.cache
+C:\Users\STUDENTS-1211-7\Desktop\Djeni 10a\srochnaOcenka_zad\stack_zad1\obj\Debug\stack_zad1.csproj.CoreCompileInputs.cache
+C:\Users\STUDENTS-1211-7\Desktop\Djeni 10a\srochnaOcenka_zad\stack_zad1\obj\Debug\stack_zad1.exe
+C:\Users\STUDENTS-1211-7\Desktop\Djeni 10a\srochnaOcenka_zad\stack_zad1\obj\Debug\stack_zad1.pdb
+D:\school\Djeni 10a\Programirane\srochnaOcenka_zad\srochnaOcenka_zad\stack_zad1\bin\Debug\stack_zad1.exe.config
+D:\school\Djeni 10a\Programirane\srochnaOcenka_zad\srochnaOcenka_zad\stack_zad1\bin\Debug\stack_zad1.exe
+D:\school\Djeni 10a\Programirane\srochnaOcenka_zad\srochnaOcenka_zad\stack_zad1\bin\Debug\stack_zad1.pdb
+D:\school\Djeni 10a\Programirane\srochnaOcenka_zad\srochnaOcenka_zad\stack_zad1\obj\Debug\stack_zad1.csproj.AssemblyReference.cache
+D:\school\Djeni 10a\Programirane\srochnaOcenka_zad\srochnaOcenka_zad\stack_zad1\obj\Debug\stack_zad1.csproj.CoreCompileInputs.cache
+D:\school\Djeni 10a\Programirane\srochnaOcenka_zad\srochnaOcenka_zad\stack_zad1\obj\Debug\stack_zad1.exe
+D:\school\Djeni 10a\Programirane\srochnaOcenka_zad\srochnaOcenka_zad\stack_zad1\obj\Debug\stack_zad1.pdb

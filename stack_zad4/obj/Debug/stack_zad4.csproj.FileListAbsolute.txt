@@ -1,0 +1,8 @@
+C:\Users\STUDENTS-1211-7\Desktop\Djeni 10a\srochnaOcenka_zad\srochnaOcenka_zad\stack_zad4\bin\Debug\stack_zad4.exe.config
+C:\Users\STUDENTS-1211-7\Desktop\Djeni 10a\srochnaOcenka_zad\srochnaOcenka_zad\stack_zad4\bin\Debug\stack_zad4.exe
+C:\Users\STUDENTS-1211-7\Desktop\Djeni 10a\srochnaOcenka_zad\srochnaOcenka_zad\stack_zad4\bin\Debug\stack_zad4.pdb
+C:\Users\STUDENTS-1211-7\Desktop\Djeni 10a\srochnaOcenka_zad\srochnaOcenka_zad\stack_zad4\obj\Debug\stack_zad4.csproj.AssemblyReference.cache
+C:\Users\STUDENTS-1211-7\Desktop\Djeni 10a\srochnaOcenka_zad\srochnaOcenka_zad\stack_zad4\obj\Debug\stack_zad4.csproj.CoreCompileInputs.cache
+C:\Users\STUDENTS-1211-7\Desktop\Djeni 10a\srochnaOcenka_zad\srochnaOcenka_zad\stack_zad4\obj\Debug\stack_zad4.exe
+C:\Users\STUDENTS-1211-7\Desktop\Djeni 10a\srochnaOcenka_zad\srochnaOcenka_zad\stack_zad4\obj\Debug\stack_zad4.pdb
+C:\Users\STUDENTS-1211-7\Desktop\Djeni 10a\srochnaOcenka_zad\srochnaOcenka_zad\stack_zad4\obj\Debug\stack_zad4.exe.config

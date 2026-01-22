@@ -1,0 +1,7 @@
+C:\Users\STUDENTS-1211-7\Desktop\Djeni 10a\srochnaOcenka_zad\stack_zad2\bin\Debug\stack_zad2.exe.config
+C:\Users\STUDENTS-1211-7\Desktop\Djeni 10a\srochnaOcenka_zad\stack_zad2\bin\Debug\stack_zad2.exe
+C:\Users\STUDENTS-1211-7\Desktop\Djeni 10a\srochnaOcenka_zad\stack_zad2\bin\Debug\stack_zad2.pdb
+C:\Users\STUDENTS-1211-7\Desktop\Djeni 10a\srochnaOcenka_zad\stack_zad2\obj\Debug\stack_zad2.csproj.AssemblyReference.cache
+C:\Users\STUDENTS-1211-7\Desktop\Djeni 10a\srochnaOcenka_zad\stack_zad2\obj\Debug\stack_zad2.csproj.CoreCompileInputs.cache
+C:\Users\STUDENTS-1211-7\Desktop\Djeni 10a\srochnaOcenka_zad\stack_zad2\obj\Debug\stack_zad2.exe
+C:\Users\STUDENTS-1211-7\Desktop\Djeni 10a\srochnaOcenka_zad\stack_zad2\obj\Debug\stack_zad2.pdb
